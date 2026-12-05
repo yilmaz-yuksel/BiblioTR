@@ -11,7 +11,7 @@ Türkiye'nin ulusal atıf dizini TR Dizin'den kayıt çekme, denetleme ve bibliy
 
 [![tests](https://github.com/yilmaz-yuksel/BiblioTR/actions/workflows/tests.yml/badge.svg)](https://github.com/yilmaz-yuksel/BiblioTR/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![DOI](https://zenodo.org/badge/1410751450.svg)](https://doi.org/10.5281/zenodo.23271563)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24876409.svg)](https://doi.org/10.5281/zenodo.24876409)
 
 [TR Dizin](https://search.trdizin.gov.tr) arama API'sinden anahtar kelimeye ve filtrelere göre yayın
 verisi toplayan, SQLite'ta saklayan, bibliyometrik analizler yapan ve verileri VOSviewer,
@@ -282,9 +282,9 @@ yanıtlarının yapısını korur; içlerindeki tüm bibliyografik ve kişisel b
 ## Atıf
 
 Bu aracı araştırmanızda kullanırsanız lütfen atıf yapın. Atıf bilgileri [`CITATION.cff`](CITATION.cff)
-dosyasındadır; GitHub bunu "Cite this repository" altında gösterir. 1.1.0 sürümü Zenodo'da arşivlenmiştir:
-https://doi.org/10.5281/zenodo.24301966 (1.0.0 sürümü: https://doi.org/10.5281/zenodo.23271564; tüm sürümler:
-https://doi.org/10.5281/zenodo.23271563).
+dosyasındadır; GitHub bunu "Cite this repository" altında gösterir. 1.1.1 sürümü Zenodo'da arşivlenmiştir:
+https://doi.org/10.5281/zenodo.24876409 (1.0.0 sürümü:
+https://doi.org/10.5281/zenodo.23271564).
 
 ## Lisans
 

@@ -11,7 +11,7 @@ Harvesting, validating and exporting records from TR Dizin, Türkiye's national 
 
 [![tests](https://github.com/yilmaz-yuksel/BiblioTR/actions/workflows/tests.yml/badge.svg)](https://github.com/yilmaz-yuksel/BiblioTR/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![DOI](https://zenodo.org/badge/1410751450.svg)](https://doi.org/10.5281/zenodo.23271563)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24876409.svg)](https://doi.org/10.5281/zenodo.24876409)
 
 A Python toolkit and web interface for harvesting publication records from
 [TR Dizin](https://search.trdizin.gov.tr), Türkiye's national citation index operated by
@@ -83,8 +83,31 @@ This opens `http://localhost:8501`. The interface is currently in Turkish. Tabs:
 | Yasalar (Laws) | Lotka (author productivity) and Bradford (journal zones) |
 | Ağlar (Networks) | Co-authorship, institution / city / country collaboration, keyword and subject co-occurrence, co-citation, bibliographic coupling, direct citation; clusters, centrality; VOSviewer files |
 | Tematik Evrim (Thematic Evolution) | Keyword / subject heat map by period |
+| Eşanlamlılar (Thesaurus) | Merge suggestions for authors, institutions and keywords, accept or keep separate, thesaurus management, VOSviewer and bibliometrix thesaurus files |
 | Dışa Aktar (Export) | CSV, Excel, WoS plain text, RIS, BibTeX |
 | Ham Veri (Raw Data) | Raw JSON fields side by side with normalised fields |
+
+Indicators in the Overview tab and in `bibliotr stats`:
+
+| Turkish label | English |
+|---|---|
+| Yayın sayısı | Publications |
+| Zaman aralığı | Time span |
+| Dergi sayısı | Journals |
+| Yazar sayısı | Authors (distinct identities) |
+| Anahtar kelime sayısı | Distinct keywords |
+| Toplam atıf | Total citations (TR Dizin) |
+| Yayın başına ortalama atıf | Mean citations per publication |
+| Yayın başına ortalama yazar | Mean authors per publication |
+| Tek yazarlı yayın oranı (%) | Single-authored publications (%) |
+| İşbirliği indeksi | Collaboration index |
+| Açık erişim oranı (%) | Open access publications (%) |
+| Yıllık büyüme oranı (%) | Annual growth rate (%) |
+| Kaynakçası olan yayın (%) | Publications with a reference list (%) |
+| Yayın başına ortalama kaynak | Mean references per publication |
+
+Sheets of the Excel export: Yayinlar (publications), Yazarlar (authors), AnahtarKelimeler (keywords), Konular
+(subjects), Kaynakca (references), AtifYapanlar (citing records).
 
 ## Command line
 
@@ -299,9 +322,9 @@ used to exercise fallback field names.
 ## Citation
 
 If you use this software in your research, please cite it. Citation metadata is provided in
-[`CITATION.cff`](CITATION.cff); GitHub shows it under "Cite this repository". Version 1.1.0 is archived
-on Zenodo: https://doi.org/10.5281/zenodo.24301966 (version 1.0.0: https://doi.org/10.5281/zenodo.23271564; all
-versions: https://doi.org/10.5281/zenodo.23271563).
+[`CITATION.cff`](CITATION.cff); GitHub shows it under "Cite this repository". Version 1.1.1 is archived
+on Zenodo: https://doi.org/10.5281/zenodo.24876409 (version 1.0.0:
+https://doi.org/10.5281/zenodo.23271564).
 
 ## License
 
